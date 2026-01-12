@@ -364,7 +364,7 @@ Excel .xlsx
 
 
 
-pyinstaller --noconfirm --windowed --collect-all tkcalendar --collect-data babel mssql\_export\_gui.py
+pyinstaller --noconfirm --windowed --collect-all tkcalendar --collect-data babel mssql\_export\_gui_1.py
 
 
 
@@ -372,7 +372,7 @@ pyinstaller --noconfirm --windowed --collect-all tkcalendar --collect-data babel
 
 
 
-請交付 dist\\mssql\_export\_gui\\ 整包資料夾（不可只拿 exe）
+請交付 dist\\mssql\_export\_gui_\1\\ 整包資料夾（不可只拿 exe）
 
 
 
